@@ -7,7 +7,7 @@ public class DiscreteMathematicsExplorer {
     public static void main(String[] args) {
 
         while (true) {
-            System.out.println("\n=== DISCRETE MATHEMATICS TOOLKIT ===");
+            System.out.println("\n=== DISCRETE MATHEMATICS CONCEPTS EXPLORER ===");
             System.out.println("1. Proposition Evaluator");
             System.out.println("2. Logical Equivalence Checker");
             System.out.println("3. Proof Technique Demo");
@@ -103,15 +103,20 @@ public class DiscreteMathematicsExplorer {
             }
         }
 
-        boolean reflexive = true, symmetric = true;
+        boolean reflexive = true;
+        boolean symmetric = true;
 
         for (int i = 0; i < n; i++) {
-            if (matrix[i][i] != 1) reflexive = false;
+            if (matrix[i][i] != 1) {
+                reflexive = false;
+            }
         }
 
         for (int i = 0; i < n; i++) {
             for (int j = 0; j < n; j++) {
-                if (matrix[i][j] != matrix[j][i]) symmetric = false;
+                if (matrix[i][j] != matrix[j][i]) {
+                    symmetric = false;
+                }
             }
         }
 
